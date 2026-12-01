@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10101d">
+  <meta name="description" content="DEMIXRA — мобильные головоломки и игровые миры.">
+  <title>DEMIXRA — Mobile Games</title>
+  <link rel="stylesheet" href="home.css">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <script defer src="home.js"></script>
+</head>
+<body>
+  <header class="top">
+    <a class="logo brand" href="./" aria-label="DEMIXRA home">
+      <img src="assets/demixra-logo.webp" alt="DEMIXRA">
+    </a>
+    <nav>
+      <a href="#games" data-ru="Игры" data-en="Games">Игры</a>
+      <a href="#about" data-ru="О нас" data-en="About">О нас</a>
+      <a href="#contact" data-ru="Контакты" data-en="Contact">Контакты</a>
+      <div class="languages">
+        <button data-lang="ru" aria-pressed="true">RU</button>
+        <button data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i> INDEPENDENT GAME STUDIO</span>
+        <h1 data-ru="Играй. Думай. Открывай новое." data-en="Play. Think. Discover.">Играй. Думай. Открывай новое.</h1>
+        <p data-ru="Открой пять уникальных миров Arrow Cult. Освобождай стрелки, находи решения и бросай вызов своей логике." data-en="Discover five unique Arrow Cult worlds. Release arrows, find solutions and challenge your logic.">Открой пять уникальных миров Arrow Cult. Освобождай стрелки, находи решения и бросай вызов своей логике.</p>
+        <div class="hero-actions">
+          <a class="cta" href="#games" data-ru="Смотреть игры ↗" data-en="Explore games ↗">Смотреть игры ↗</a>
+          <a class="cta secondary ghost" href="#contact" data-ru="Связаться" data-en="Contact us">Связаться</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+        <img class="hero-logo" src="assets/demixra-logo.webp" alt="">
+        
+      </div>
+    </section>
+
+    <section id="games" class="section">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">01 / GAME COLLECTION</span>
+          <h2>Arrow Cult</h2>
+        </div>
+        <p data-ru="Пять игр. Пять разных миров логики." data-en="Five games. Five distinct worlds of logic.">Пять игр. Пять разных миров логики.</p>
+      </div>
+      <div id="game-grid" class="game-grid"></div>
+      <noscript><p>Arrow Cult: Classic · Hexa · Flow · Grid · Cult</p></noscript>
+    </section>
+
+    <section id="about" class="about section">
+      <div>
+        <span class="eyebrow">02 / ABOUT DEMIXRA</span>
+        <h2 data-ru="Любопытство — начало игры." data-en="Curiosity starts the game.">Любопытство — начало игры.</h2>
+      </div>
+      <p data-ru="DEMIXRA — независимый игровой бренд. Мы создаём мобильные головоломки с понятной механикой, выразительным дизайном и собственным фирменным стилем." data-en="DEMIXRA is an independent gaming brand. We create mobile puzzle games with approachable mechanics, expressive design and a recognizable studio identity.">DEMIXRA — независимый игровой бренд. Мы создаём мобильные головоломки с понятной механикой, выразительным дизайном и собственным фирменным стилем.</p>
+    </section>
+
+    <section id="contact" class="contact section">
+      <div>
+        <span class="eyebrow">03 / GET IN TOUCH</span>
+        <h2 data-ru="Есть вопрос или идея?" data-en="A question or an idea?">Есть вопрос или идея?</h2>
+        <p data-ru="Напишите нам — обратная связь помогает делать игры лучше." data-en="Get in touch — your feedback helps us make better games.">Напишите нам — обратная связь помогает делать игры лучше.</p>
+      </div>
+      <a class="cta secondary" href="mailto:demixra@list.ru">demixra@list.ru ↗</a>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo footer-brand" href="./"><img src="assets/demixra-logo.webp" alt="DEMIXRA"></a>
+    <span>© 2026 DEMIXRA</span>
+    <a id="privacy" href="privacy/" data-ru="Политика конфиденциальности" data-en="Privacy policy">Политика конфиденциальности</a>
+    <a href="privacy/en/" lang="en">Privacy EN</a>
+  </footer>
+</body>
+</html>
